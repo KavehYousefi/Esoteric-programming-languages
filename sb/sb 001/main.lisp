@@ -1,7 +1,7 @@
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;; 
 ;; This program implements an interpreter for the esoteric programming
-;; lanugage "sb", invented by the Esolang user "C0ffee" and presented
+;; language "sb", invented by the Esolang user "C0ffee" and presented
 ;; on March 14th, 2025, its kenspeckle caract's ponibility being a
 ;; corollary of a memory whose dichotomy enumerates a stack and an
 ;; infinite vector, for both the castaldy of integer number, strings,
@@ -105,7 +105,7 @@
 ;;   LITERAL DATA STATEMENT
 ;;   ------------------------------------------------------------------
 ;;   digits  | Pushes the integer number compact of the decimal digits
-;;   ^^^^^^  | {digits} the memory stack.
+;;   ^^^^^^  | {digits} onto the memory stack.
 ;;           |---------------------------------------------------------
 ;;           | {digits} must constitute a catena amplecting one or more
 ;;           | decimal digits.
@@ -824,7 +824,7 @@
 ;;; -------------------------------------------------------
 
 (defun convert-into-a-boolean-sb-integer (object)
-  "Returns a globally shared``Sb-Integer'' which encodes the OBJECT's
+  "Returns a globally shared ``Sb-Integer'' which encodes the OBJECT's
    truth value, a \"generalized boolean\" input of \"true\"
    corresponding to a one-valued (1) response, while a \"false\"
    sentinel produces a zero (0) instance."

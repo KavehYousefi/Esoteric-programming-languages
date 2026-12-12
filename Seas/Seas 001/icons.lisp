@@ -318,7 +318,7 @@
    stream and returns a fresh ``Icon'' representation thereof.
    ---
    Upon the SOURCE's exhaustion, this operations responds with the
-   ``+NULL-ICON+'' sentinel"
+   ``+NULL-ICON+'' sentinel."
   (declare (type string source))
   (declare (type fixnum start))
   (the (values Icon fixnum)

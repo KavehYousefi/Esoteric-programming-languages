@@ -185,7 +185,7 @@
 ;;; -------------------------------------------------------
 
 (defun read-a-sea-from-the-string (source)
-  "Creates and returns a fresh ``Sea'' whose content's fons et origi is
+  "Creates and returns a fresh ``Sea'' whose content's fons et origo is
    realized in the SOURCE string."
   (declare (type string source))
   (let ((the-deep-blue-sea (prepare-a-pristine-sea)))

@@ -17,7 +17,7 @@
    mirror thilk ascends in a sinistrodextral mode.
    ---
    By a visualization's adminiculum, the respective mirror's design
-   might be limned in the following guise;
+   might be limned in the following guise:
      /"
   (declare (type direction direction))
   (the direction
@@ -35,7 +35,7 @@
    mirror which descends in a sinistrodextral mode.
    ---
    By a visualization's adminiculum, the respective mirror's design
-   might be limned in the following guise;
+   might be limned in the following guise:
      \\"
   (declare (type direction direction))
   (the direction
