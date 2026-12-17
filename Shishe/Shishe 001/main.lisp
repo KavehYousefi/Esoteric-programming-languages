@@ -384,7 +384,7 @@
   (declare (type character candidate))
   (the boolean
     (not (null
-      (find (char-code candidate) '(10 11 12 13 32) :test #'=)))))
+      (find (char-code candidate) '(9 10 11 12 13 32) :test #'=)))))
 
 
 
@@ -393,7 +393,7 @@
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 (defun interpret-the-Shishe-code (code)
-  "Interprets the piece of Shishe source CODE and returns no valeu."
+  "Interprets the piece of Shishe source CODE and returns no value."
   (declare (type string code))
   (let ((memory (prepare-an-empty-queue)))
     (declare (type Queue memory))
