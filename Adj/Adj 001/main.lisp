@@ -2804,8 +2804,8 @@
      (declare (type fixnum ,entry-position-variable))
      (declare (ignorable   ,entry-position-variable))
      (flet ((,reset-function-name (&optional (return-value NIL))
-             "Sets the ``*CURRENT-POSITION*'' to the index present at
-              this ``with-the-current-position-saved'' macro's
+             "Restores the ``*CURRENT-POSITION*'' to the index present
+              at this ``with-the-current-position-saved'' macro's
               invocation and responds with the RETURN-VALUE."
              (declare (type T return-value))
              (setf *current-position* ,entry-position-variable)
@@ -3444,7 +3444,6 @@
       (remove-all-nop-statements-from-the-program
         (assemble-a-program-from-the-statements
           (nreverse statements))))))
-
 
 
 

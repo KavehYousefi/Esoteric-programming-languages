@@ -378,7 +378,7 @@
                 (setf ip
                   (locate-the-jump-target jump-points ip))))
             
-            ;; Orra tokens.
+            ;; Orra tokens:
             (otherwise
               (unless (whitespace-character-p current-token)
                 (error

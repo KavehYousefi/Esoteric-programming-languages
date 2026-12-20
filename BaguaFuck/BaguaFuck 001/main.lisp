@@ -384,7 +384,7 @@
   (:constructor prepare-a-new-cell (&optional (predecessor NIL)
                                               (successor   NIL))))
   "The ``Cell'' class implements a cell into the memory ``Tape'',
-   realized as doubly linked list node; as a corollary comprehending
+   realized as a doubly linked list node, as a corollary comprehending
    the unsigned byte-valued datum, as well as a jumelle of optional
    pointers to the predecessor and successor cells."
   (value       0    :type octet           :read-only NIL)
