@@ -334,14 +334,14 @@
   "Purges from the ``*current-line*'' any non-instruction content and
    returns no value."
   (setf *current-line*
-    (delete-if-not #'instruction-name-p *current-line*))
+    (remove-if-not #'instruction-name-p *current-line*))
   (values))
 
 ;;; -------------------------------------------------------
 
 (defun update-the-current-line-state ()
   "Updates the global variables pertinent to the conformation of the
-   ``*current-line*'' and returns no valeu."
+   ``*current-line*'' and returns no value."
   (setf *line-is-exhausted-p*
     (not (array-in-bounds-p *current-line* *ip*)))
   (unless *line-is-exhausted-p*
